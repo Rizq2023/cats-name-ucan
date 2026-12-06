@@ -1,7 +1,7 @@
 import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
 
 const LINE =
-  "I named my orange cat Ucan because the 4 letters U-C-A-N hide inside kUCANg — Indonesian for 'cat' — and every cat on my street is scared of the cat hiding in the name.";
+  "I named my orange cat Ucan because 'kucing' means 'cat' in Indonesian and the 4 letters U-C-A-N hide inside kUCANg — and every cat on my street is scared of the cat hiding in the name.";
 
 function main(): void {
   const text = LINE.trim();
